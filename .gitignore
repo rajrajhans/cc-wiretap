@@ -1,0 +1,5 @@
+data/
+.proxy-certs/
+network_log.json
+node_modules/
+.direnv/
